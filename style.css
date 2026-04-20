@@ -1,0 +1,9 @@
+
+body {font-family: Arial; margin:0; background:#111; color:#fff;}
+header {display:flex; justify-content:space-between; padding:20px; background:#000;}
+nav a {color:#fff; margin:10px;}
+.hero {text-align:center; padding:100px;}
+#tours {display:flex; flex-wrap:wrap;}
+.tour {border:1px solid #444; margin:10px; padding:10px;}
+.hidden {display:none;}
+.popup-content {background:#222; padding:20px;}
